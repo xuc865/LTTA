@@ -11,7 +11,7 @@ severity=5
 
 for imb in "${imbs[@]}"; do
     for type in "${CORRUPTION_TYPES[@]}"; do
-        python main.py  --data-root ${DATAPATH} \
+        python main_ltta.py  --data-root ${DATAPATH} \
                             --config configs \
                             --wandb-log \
                             --datasets flowers102/caltech101/pets/cars/food101/aircraft/sun397//eurosat/ucf101/caltech101 \

@@ -1,7 +1,7 @@
 import os
 
 from .utils import DatasetBase
-from .oxford_pets import OxfordPets
+from .oxford_pets import Oxforlttats
 
 
 template = ['{} texture.']
@@ -18,7 +18,7 @@ class DescribableTextures(DatasetBase):
 
         self.template = template
 
-        test = OxfordPets.read_split(self.split_path, self.image_dir)
+        test = Oxforlttats.read_split(self.split_path, self.image_dir)
         imb_ratio = imb
         if imb:
             test, diri = self.gen_imbalanced_data(test, imb_ratio, args=args) 

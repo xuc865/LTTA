@@ -1,4 +1,4 @@
-from .oxford_pets import OxfordPets
+from .oxford_pets import Oxforlttats
 from .eurosat import EuroSAT
 from .ucf101 import UCF101
 from .sun397 import SUN397
@@ -15,7 +15,7 @@ from .imagenet_sketch import ImageNetSketch
 
 
 dataset_list = {
-                "pets": OxfordPets,
+                "pets": Oxforlttats,
                 "eurosat": EuroSAT,
                 "ucf101": UCF101,
                 "sun397": SUN397,

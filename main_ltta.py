@@ -20,7 +20,7 @@ import open_clip
 def get_arguments():
     """Get arguments of the test-time adaptation."""
     parser = argparse.ArgumentParser()
-    parser.add_argument('--config', dest='config', required=True, help='settings of DPE on specific dataset in yaml format.')
+    parser.add_argument('--config', dest='config', required=True, help='settings of ltta on specific dataset in yaml format.')
     parser.add_argument('--wandb-log', dest='wandb', action='store_true', help='Whether you want to log to wandb. Include this flag to enable logging.')
     parser.add_argument('--datasets', dest='datasets', type=str, required=True, help="Datasets to process, separated by a slash (/). Example: I/A/V/R/S")
     parser.add_argument('--data-root', dest='data_root', type=str, default='../data/', help='Path to the datasets directory. Default is ../data/')
@@ -172,7 +172,7 @@ class SmoothCrossEntropy(nn.Module):
         loss = -(target_probs * torch.log_softmax(logits, dim=-1)).sum(dim=-1)
         return loss.mean()
 
-def run_test_dpe(det_cfg, ext_cfg, lr_cfg, loader, clip_model, clip_weights, dataset_name, args, enable_bem, alpha=None, beta=None, det_able=None, num_samples=None):  
+def run_test_ltta(det_cfg, ext_cfg, lr_cfg, loader, clip_model, clip_weights, dataset_name, args, enable_bem, alpha=None, beta=None, det_able=None, num_samples=None):  
     fas = []
     with torch.cuda.amp.autocast():
         det_cache, accuracies, macro = {}, [], []
@@ -376,7 +376,7 @@ def main():
         date = datetime.now().strftime("%b%d_%H-%M-%S")
         group_name = f"{args.backbone}_{args.datasets}_{date}"
     
-    # Run DPE on each dataset
+    # Run ltta on each dataset
     datasets = args.datasets.split('/')
     for dataset_name in datasets:
         # Set random seed
@@ -397,7 +397,7 @@ def main():
         #     run_name = f"{dataset_name}"
         #     run = wandb.init(project="ETTA-CLIP", config=cfg, group=group_name, name=run_name)
 
-        acc = run_test_dpe(cfg['positive'], cfg['negative'], cfg['learning_rate'], test_loader, clip_model, clip_weights, dataset_name, args, enable_bem, args.alpha, args.beta, args.nable, args.dropnum)
+        acc = run_test_ltta(cfg['positive'], cfg['negative'], cfg['learning_rate'], test_loader, clip_model, clip_weights, dataset_name, args, enable_bem, args.alpha, args.beta, args.nable, args.dropnum)
 
         # if args.wandb:
         #     wandb.log({f"{dataset_name}": acc})
