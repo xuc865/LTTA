@@ -323,12 +323,12 @@ def run_test_ltta(det_cfg, ext_cfg, lr_cfg, loader, clip_model, clip_weights, da
         total_macro_f1 = f1_score(targs, preds, average='macro') 
         print(f"Total Macro-F1 after training: {total_macro_f1:.4f}")   
     
-    with open("/root/dcx/Hohenstaufen/imsample.txt","a") as f:   
+    with open("/path/to/your/codebase/imsample.txt","a") as f:   
         f.write(str(labi)+'\n')
     f.close()
                 
     print("---- LTTA3's test accuracy: {:.2f}. ----\n".format(sum(accuracies)/len(accuracies)))   
-    with open("/root/dcx/Hohenstaufen/ltta3na.txt","a") as f:
+    with open("/path/to/your/codebase/ltta3na.txt","a") as f:
         f.write("KK {} DATASET: {}, ctype: {} LEASTK:{}, EXPERT:{} ETA:{} SEED:{} ALPHA:{} BETA:{} IMB: {}, ACC {}".format(args.backbone, dataset_name, args.ctype, args.leastk, args.expert, args.eta, args.seed, args.alpha, args.beta, args.imb, sum(accuracies)/len(accuracies))+'\n')
         f.write(f"DATASET: {dataset_name}, NOISE:{args.noise} NVIEW:{args.nview} DROPNUM:{args.dropnum} TEMP:{args.temp} IMB: {args.imb}, Total Macro-F1 after training: {total_macro_f1:.4f}, Head Acc after training: {total_head_acc:.4f} Tail Acc after Training: {total_tail_acc:.4f}"+'\n\n')
          
@@ -362,11 +362,11 @@ def main():
 
     # Initialize CLIP model
     if args.backbone == 'S':
-        clip_model, _, preprocess = open_clip.create_model_and_transforms('ViT-L-16-SigLIP-256', pretrained="/data_disk/wx/xc/Pretrained/S/open_clip_pytorch_model.bin") # 
+        clip_model, _, preprocess = open_clip.create_model_and_transforms('ViT-L-16-SigLIP-256', pretrained="/PATH/TO/YOUR/PRETRAIN/S/open_clip_pytorch_model.bin") # 
     elif args.backbone == 'META':
-        clip_model, _, preprocess = open_clip.create_model_and_transforms('ViT-bigG-14', pretrained="/data_disk/wx/xc/Pretrained/META/G14_fullcc2.5b.pt") # hf-hub:laion/CLIP-ViT-L-14-laion2B-s32B-b82K
+        clip_model, _, preprocess = open_clip.create_model_and_transforms('ViT-bigG-14', pretrained="/PATH/TO/YOUR/PRETRAIN/META/G14_fullcc2.5b.pt") # hf-hub:laion/CLIP-ViT-L-14-laion2B-s32B-b82K
     elif args.backbone == 'H':
-        clip_model, _, preprocess = open_clip.create_model_and_transforms('ViT-H-14', pretrained="/data_disk/wx/xc/Pretrained/VITH/open_clip_pytorch_model.bin") # hf-hub:laion/CLIP-ViT-L-14-laion2B-s32B-b82K
+        clip_model, _, preprocess = open_clip.create_model_and_transforms('ViT-H-14', pretrained="/PATH/TO/YOUR/PRETRAIN/VITH/open_clip_pytorch_model.bin") # hf-hub:laion/CLIP-ViT-L-14-laion2B-s32B-b82K
     else:
         clip_model, preprocess = clip.load(args.backbone, args=args)
     clip_model.eval()

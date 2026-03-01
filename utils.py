@@ -241,8 +241,8 @@ class AddGaussianNoise(object):
 
 
 import sys
-if "/root/dcx/Hohenstaufen//fanben" not in sys.path:
-    sys.path.append("/root/dcx/Hohenstaufen//fanben")
+if "/path/to/your/codebase//corruption" not in sys.path:
+    sys.path.append("/path/to/your/codebase//corruption")
 from corruption import RandomCorruptionTransform
  
 def get_preprocess(args):
