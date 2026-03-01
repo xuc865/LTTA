@@ -1,0 +1,514 @@
+DATASET: pets, IMB 0.1, ACC 87.71686328938237
+DATASET: pets, IMB: 0.1, Total Macro-F1 after training: 0.8601
+
+DATASET: cars, IMB 0.1, ACC 68.17896717541292
+DATASET: cars, IMB: 0.1, Total Macro-F1 after training: 0.6306
+
+DATASET: ucf101, IMB 0.1, ACC 71.09581789306512
+DATASET: ucf101, IMB: 0.1, Total Macro-F1 after training: 0.6426
+
+DATASET: caltech101, IMB 0.1, ACC 94.0650406504065
+DATASET: caltech101, IMB: 0.1, Total Macro-F1 after training: 0.9096
+
+DATASET: food101, IMB 0.1, ACC 86.23310810810811
+DATASET: food101, IMB: 0.1, Total Macro-F1 after training: 0.8382
+
+DATASET: sun397, IMB 0.1, ACC 66.59622242768458
+DATASET: sun397, IMB: 0.1, Total Macro-F1 after training: 0.6260
+
+DATASET: aircraft, IMB 0.1, ACC 23.83177570093458
+DATASET: aircraft, IMB: 0.1, Total Macro-F1 after training: 0.1995
+
+DATASET: flowers102, IMB 0.1, ACC 71.70608108108108
+DATASET: flowers102, IMB: 0.1, Total Macro-F1 after training: 0.6476
+
+DATASET: dtd, IMB 0.1, ACC 44.30577223088923
+DATASET: dtd, IMB: 0.1, Total Macro-F1 after training: 0.3686
+
+DATASET: eurosat, IMB 0.1, ACC 57.022318998366906
+DATASET: eurosat, IMB: 0.1, Total Macro-F1 after training: 0.5825
+
+DATASET: A, IMB 0.1, ACC 60.00886393854336
+DATASET: A, IMB: 0.1, Total Macro-F1 after training: 0.5430
+
+DATASET: R, IMB 0.1, ACC 81.23492185587916
+DATASET: R, IMB: 0.1, Total Macro-F1 after training: 0.7800
+
+DATASET: V, IMB 0.1, ACC 66.21150493898897
+DATASET: V, IMB: 0.1, Total Macro-F1 after training: 0.6053
+
+DATASET: S, IMB 0.1, ACC 47.55464129596297
+DATASET: S, IMB: 0.1, Total Macro-F1 after training: 0.4577
+
+
+
+
+DATASET: pets, IMB 0.05, ACC 87.06382978723404
+DATASET: pets, IMB: 0.05, Total Macro-F1 after training: 0.8406
+
+DATASET: pets, IMB 0.05, ACC 86.63829787234043
+DATASET: pets, IMB: 0.05, Total Macro-F1 after training: 0.8376
+
+DATASET: cars, IMB 0.05, ACC 67.77092963533642
+DATASET: cars, IMB: 0.05, Total Macro-F1 after training: 0.6061
+
+DATASET: ucf101, IMB 0.05, ACC 70.3921568627451
+DATASET: ucf101, IMB: 0.05, Total Macro-F1 after training: 0.6149
+
+DATASET: caltech101, IMB 0.05, ACC 94.14157851912124
+DATASET: caltech101, IMB: 0.05, Total Macro-F1 after training: 0.9097
+
+DATASET: food101, IMB 0.05, ACC 85.9621778886118
+DATASET: food101, IMB: 0.05, Total Macro-F1 after training: 0.8200
+
+DATASET: sun397, IMB 0.05, ACC 65.4054054054054
+DATASET: sun397, IMB: 0.05, Total Macro-F1 after training: 0.5879
+
+DATASET: aircraft, IMB 0.05, ACC 25.386100386100384
+DATASET: aircraft, IMB: 0.05, Total Macro-F1 after training: 0.2026
+
+DATASET: flowers102, IMB 0.05, ACC 72.80076081787922
+DATASET: flowers102, IMB: 0.05, Total Macro-F1 after training: 0.6388
+
+DATASET: dtd, IMB 0.05, ACC 44.72168905950096
+DATASET: dtd, IMB: 0.05, Total Macro-F1 after training: 0.3366
+
+DATASET: eurosat, IMB 0.05, ACC 55.341391702058154
+DATASET: eurosat, IMB: 0.05, Total Macro-F1 after training: 0.5373
+
+DATASET: A, IMB 0.05, ACC 60.402573832700874
+DATASET: A, IMB: 0.05, Total Macro-F1 after training: 0.5338
+
+DATASET: R, IMB 0.05, ACC 81.60577393573642
+DATASET: R, IMB: 0.05, Total Macro-F1 after training: 0.7594
+
+DATASET: V, IMB 0.05, ACC 64.70996873914554
+DATASET: V, IMB: 0.05, Total Macro-F1 after training: 0.5617
+
+DATASET: S, IMB 0.05, ACC 45.653976149480265
+DATASET: S, IMB: 0.05, Total Macro-F1 after training: 0.4346
+
+DATASET: pets, IMB 0.01, ACC 83.72670807453416
+DATASET: pets, IMB: 0.01, Total Macro-F1 after training: 0.8034
+
+DATASET: cars, IMB 0.01, ACC 68.50245190494154
+DATASET: cars, IMB: 0.01, Total Macro-F1 after training: 0.5513
+
+DATASET: ucf101, IMB 0.01, ACC 71.92307692307692
+DATASET: ucf101, IMB: 0.01, Total Macro-F1 after training: 0.5801
+
+DATASET: caltech101, IMB 0.01, ACC 94.79166666666667
+DATASET: caltech101, IMB: 0.01, Total Macro-F1 after training: 0.9014
+
+DATASET: food101, IMB 0.01, ACC 85.64885496183206
+DATASET: food101, IMB: 0.01, Total Macro-F1 after training: 0.7621
+
+DATASET: sun397, IMB 0.01, ACC 65.44970986460348
+DATASET: sun397, IMB: 0.01, Total Macro-F1 after training: 0.5464
+
+DATASET: aircraft, IMB 0.01, ACC 23.916083916083917
+DATASET: aircraft, IMB: 0.01, Total Macro-F1 after training: 0.1671
+
+DATASET: flowers102, IMB 0.01, ACC 70.82262210796915
+DATASET: flowers102, IMB: 0.01, Total Macro-F1 after training: 0.5776
+
+DATASET: dtd, IMB 0.01, ACC 43.17548746518106
+DATASET: dtd, IMB: 0.01, Total Macro-F1 after training: 0.3308
+
+DATASET: eurosat, IMB 0.01, ACC 48.07174887892376
+DATASET: eurosat, IMB: 0.01, Total Macro-F1 after training: 0.4519
+
+DATASET: A, IMB 0.01, ACC 61.97320341047503
+DATASET: A, IMB: 0.01, Total Macro-F1 after training: 0.4912
+
+DATASET: R, IMB 0.01, ACC 82.8909898621711
+DATASET: R, IMB: 0.01, Total Macro-F1 after training: 0.7004
+
+DATASET: V, IMB 0.01, ACC 66.81654676258992
+DATASET: V, IMB: 0.01, Total Macro-F1 after training: 0.5850
+
+DATASET: S, IMB 0.01, ACC 44.87795683724437
+DATASET: S, IMB: 0.01, Total Macro-F1 after training: 0.4149
+
+DATASET: sun397, IMB 0.01, ACC 66.17504835589942
+DATASET: sun397, IMB: 0.01, Total Macro-F1 after training: 0.5537
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DATASET: caltech101, IMB 0.1, ACC 89.4308943089431
+DATASET: caltech101, IMB: 0.1, Total Macro-F1 after training: 0.8535
+
+DATASET: pets, IMB 0.1, ACC 86.74531575294934
+DATASET: pets, IMB: 0.1, Total Macro-F1 after training: 0.8473
+
+DATASET: cars, IMB 0.1, ACC 57.2234998954631
+DATASET: cars, IMB: 0.1, Total Macro-F1 after training: 0.5234
+
+DATASET: flowers102, IMB 0.1, ACC 67.94763513513513
+DATASET: flowers102, IMB: 0.1, Total Macro-F1 after training: 0.6028
+
+DATASET: food101, IMB 0.1, ACC 77.75337837837837
+DATASET: food101, IMB: 0.1, Total Macro-F1 after training: 0.7454
+
+DATASET: aircraft, IMB 0.1, ACC 15.42056074766355
+DATASET: aircraft, IMB: 0.1, Total Macro-F1 after training: 0.1339
+
+DATASET: sun397, IMB 0.1, ACC 61.66952846387532
+DATASET: sun397, IMB: 0.1, Total Macro-F1 after training: 0.5652
+
+DATASET: dtd, IMB 0.1, ACC 45.24180967238689
+DATASET: dtd, IMB: 0.1, Total Macro-F1 after training: 0.3755
+
+DATASET: eurosat, IMB 0.1, ACC 50.0
+DATASET: eurosat, IMB: 0.1, Total Macro-F1 after training: 0.4514
+
+DATASET: ucf101, IMB 0.1, ACC 66.49020645844362
+DATASET: ucf101, IMB: 0.1, Total Macro-F1 after training: 0.5736
+
+DATASET: A, IMB 0.1, ACC 30.62490766730684
+DATASET: A, IMB: 0.1, Total Macro-F1 after training: 0.2795
+
+DATASET: R, IMB 0.1, ACC 63.008286423551624
+DATASET: R, IMB: 0.1, Total Macro-F1 after training: 0.6008
+
+DATASET: V, IMB 0.1, ACC 56.68216153399187
+DATASET: V, IMB: 0.1, Total Macro-F1 after training: 0.5053
+
+DATASET: S, IMB 0.1, ACC 35.582411931087684
+DATASET: S, IMB: 0.1, Total Macro-F1 after training: 0.3331
+
+
+
+
+DATASET: caltech101, IMB 0.05, ACC 89.34092758340114
+DATASET: caltech101, IMB: 0.05, Total Macro-F1 after training: 0.8517
+
+DATASET: pets, IMB 0.05, ACC 85.27659574468085
+DATASET: pets, IMB: 0.05, Total Macro-F1 after training: 0.8063
+
+DATASET: cars, IMB 0.05, ACC 57.49871597329224
+DATASET: cars, IMB: 0.05, Total Macro-F1 after training: 0.5020
+
+DATASET: flowers102, IMB 0.05, ACC 68.33095577746077
+DATASET: flowers102, IMB: 0.05, Total Macro-F1 after training: 0.5893
+
+DATASET: food101, IMB 0.05, ACC 77.3067331670823
+DATASET: food101, IMB: 0.05, Total Macro-F1 after training: 0.7234
+
+DATASET: aircraft, IMB 0.05, ACC 15.347490347490348
+DATASET: aircraft, IMB: 0.05, Total Macro-F1 after training: 0.1313
+
+DATASET: sun397, IMB 0.05, ACC 61.06470106470106
+DATASET: sun397, IMB: 0.05, Total Macro-F1 after training: 0.5373
+
+DATASET: dtd, IMB 0.05, ACC 42.61036468330134
+DATASET: dtd, IMB: 0.05, Total Macro-F1 after training: 0.3267
+
+DATASET: eurosat, IMB 0.05, ACC 39.00686050310356
+DATASET: eurosat, IMB: 0.05, Total Macro-F1 after training: 0.3777
+
+DATASET: ucf101, IMB 0.05, ACC 66.86274509803921
+DATASET: ucf101, IMB: 0.05, Total Macro-F1 after training: 0.5510
+
+DATASET: A, IMB 0.05, ACC 30.836495627784196
+DATASET: A, IMB: 0.05, Total Macro-F1 after training: 0.2788
+
+DATASET: R, IMB 0.05, ACC 63.32164410373512
+DATASET: R, IMB: 0.05, Total Macro-F1 after training: 0.5808
+
+DATASET: V, IMB 0.05, ACC 56.582146578673154
+DATASET: V, IMB: 0.05, Total Macro-F1 after training: 0.5116
+
+DATASET: S, IMB 0.05, ACC 34.93399655634207
+DATASET: S, IMB: 0.05, Total Macro-F1 after training: 0.3213
+
+
+
+
+DATASET: caltech101, IMB 0.01, ACC 90.17210144927536
+DATASET: caltech101, IMB: 0.01, Total Macro-F1 after training: 0.8348
+
+DATASET: pets, IMB 0.01, ACC 83.9751552795031
+DATASET: pets, IMB: 0.01, Total Macro-F1 after training: 0.7663
+
+DATASET: cars, IMB 0.01, ACC 57.299132402866846
+DATASET: cars, IMB: 0.01, Total Macro-F1 after training: 0.4511
+
+DATASET: flowers102, IMB 0.01, ACC 67.73778920308483
+DATASET: flowers102, IMB: 0.01, Total Macro-F1 after training: 0.5315
+
+DATASET: food101, IMB 0.01, ACC 76.85496183206106
+DATASET: food101, IMB: 0.01, Total Macro-F1 after training: 0.6463
+
+DATASET: aircraft, IMB 0.01, ACC 14.265734265734265
+DATASET: aircraft, IMB: 0.01, Total Macro-F1 after training: 0.1116
+
+DATASET: sun397, IMB 0.01, ACC 60.29980657640232
+DATASET: sun397, IMB: 0.01, Total Macro-F1 after training: 0.4901
+
+DATASET: dtd, IMB 0.01, ACC 41.78272980501393
+DATASET: dtd, IMB: 0.01, Total Macro-F1 after training: 0.2578
+
+DATASET: eurosat, IMB 0.01, ACC 31.031390134529147
+DATASET: eurosat, IMB: 0.01, Total Macro-F1 after training: 0.3082
+
+DATASET: ucf101, IMB 0.01, ACC 69.23076923076923
+DATASET: ucf101, IMB: 0.01, Total Macro-F1 after training: 0.5317
+
+DATASET: A, IMB 0.01, ACC 30.20706455542022
+DATASET: A, IMB: 0.01, Total Macro-F1 after training: 0.2371
+
+DATASET: R, IMB 0.01, ACC 63.19056840186809
+DATASET: R, IMB: 0.01, Total Macro-F1 after training: 0.5054
+
+DATASET: V, IMB 0.01, ACC 56.83453237410072
+DATASET: V, IMB: 0.01, Total Macro-F1 after training: 0.4900
+
+DATASET: S, IMB 0.01, ACC 34.10611629441146
+DATASET: S, IMB: 0.01, Total Macro-F1 after training: 0.3010
+
+DATASET: caltech101, IMB 0.1, ACC 94.14634146341463
+DATASET: caltech101, IMB: 0.1, Total Macro-F1 after training: 0.9117
+
+DATASET: pets, IMB 0.1, ACC 86.95350451075642
+DATASET: pets, IMB: 0.1, Total Macro-F1 after training: 0.8437
+
+DATASET: caltech101, IMB 1.0, ACC 94.0365111561866
+DATASET: caltech101, IMB: 1.0, Total Macro-F1 after training: 0.9079
+
+DATASET: pets, IMB 1.0, ACC 89.53393295175798
+DATASET: pets, IMB: 1.0, Total Macro-F1 after training: 0.8906
+
+
+
+
+
+
+
+
+
+DATASET: caltech101, IMB 1.0, ACC 94.0365111561866
+DATASET: caltech101, IMB: 1.0, Total Macro-F1 after training: 0.9079, Head Acc after training: 0.9907 Tail Acc after Training: 0.8944
+
+DATASET: pets, IMB 1.0, ACC 89.53393295175798
+DATASET: pets, IMB: 1.0, Total Macro-F1 after training: 0.8906, Head Acc after training: 0.9171 Tail Acc after Training: 0.8902
+
+DATASET: cars, IMB 1.0, ACC 67.56622310657879
+DATASET: cars, IMB: 1.0, Total Macro-F1 after training: 0.6584, Head Acc after training: 0.7125 Tail Acc after Training: 0.6652
+
+DATASET: flowers102, IMB 1.0, ACC 71.13276492082827
+DATASET: flowers102, IMB: 1.0, Total Macro-F1 after training: 0.6477, Head Acc after training: 0.6732 Tail Acc after Training: 0.7340
+
+DATASET: food101, IMB 1.0, ACC 86.18151815181518
+DATASET: food101, IMB: 1.0, Total Macro-F1 after training: 0.8606, Head Acc after training: 0.8820 Tail Acc after Training: 0.8568
+
+DATASET: aircraft, IMB 1.0, ACC 25.112511251125113
+DATASET: aircraft, IMB: 1.0, Total Macro-F1 after training: 0.2175, Head Acc after training: 0.3324 Tail Acc after Training: 0.2303
+
+DATASET: sun397, IMB 1.0, ACC 67.61209068010075
+DATASET: sun397, IMB: 1.0, Total Macro-F1 after training: 0.6614, Head Acc after training: 0.6954 Tail Acc after Training: 0.6713
+
+DATASET: dtd, IMB 1.0, ACC 45.744680851063826
+DATASET: dtd, IMB: 1.0, Total Macro-F1 after training: 0.4074, Head Acc after training: 0.5247 Tail Acc after Training: 0.4415
+
+DATASET: eurosat, IMB 1.0, ACC 59.32098765432099
+DATASET: eurosat, IMB: 1.0, Total Macro-F1 after training: 0.5903, Head Acc after training: 0.6017 Tail Acc after Training: 0.5908
+
+DATASET: ucf101, IMB 1.0, ACC 70.73750991276765
+DATASET: ucf101, IMB: 1.0, Total Macro-F1 after training: 0.6838, Head Acc after training: 0.7584 Tail Acc after Training: 0.6910
+
+DATASET: caltech101, IMB 1.0, ACC 94.0365111561866
+DATASET: caltech101, IMB: 1.0, Total Macro-F1 after training: 0.9079, Head Acc after training: 0.9907 Tail Acc after Training: 0.8944
+
+DATASET: pets, IMB 1.0, ACC 89.53393295175798
+DATASET: pets, IMB: 1.0, Total Macro-F1 after training: 0.8906, Head Acc after training: 0.9171 Tail Acc after Training: 0.8902
+
+DATASET: cars, IMB 1.0, ACC 67.56622310657879
+DATASET: cars, IMB: 1.0, Total Macro-F1 after training: 0.6584, Head Acc after training: 0.7125 Tail Acc after Training: 0.6652
+
+DATASET: flowers102, IMB 1.0, ACC 71.13276492082827
+DATASET: flowers102, IMB: 1.0, Total Macro-F1 after training: 0.6477, Head Acc after training: 0.6732 Tail Acc after Training: 0.7340
+
+DATASET: food101, IMB 1.0, ACC 86.18151815181518
+DATASET: food101, IMB: 1.0, Total Macro-F1 after training: 0.8606, Head Acc after training: 0.8820 Tail Acc after Training: 0.8568
+
+DATASET: aircraft, IMB 1.0, ACC 25.112511251125113
+DATASET: aircraft, IMB: 1.0, Total Macro-F1 after training: 0.2175, Head Acc after training: 0.3324 Tail Acc after Training: 0.2303
+
+DATASET: sun397, IMB 1.0, ACC 67.61209068010075
+DATASET: sun397, IMB: 1.0, Total Macro-F1 after training: 0.6614, Head Acc after training: 0.6954 Tail Acc after Training: 0.6713
+
+DATASET: dtd, IMB 1.0, ACC 45.744680851063826
+DATASET: dtd, IMB: 1.0, Total Macro-F1 after training: 0.4074, Head Acc after training: 0.5247 Tail Acc after Training: 0.4415
+
+DATASET: eurosat, IMB 1.0, ACC 59.32098765432099
+DATASET: eurosat, IMB: 1.0, Total Macro-F1 after training: 0.5903, Head Acc after training: 0.6017 Tail Acc after Training: 0.5908
+
+DATASET: ucf101, IMB 1.0, ACC 70.73750991276765
+DATASET: ucf101, IMB: 1.0, Total Macro-F1 after training: 0.6838, Head Acc after training: 0.7584 Tail Acc after Training: 0.6910
+
+DATASET: A, IMB 1.0, ACC 59.54532206353833
+DATASET: A, IMB: 1.0, Total Macro-F1 after training: 0.5405, Head Acc after training: 0.6330 Tail Acc after Training: 0.5629
+
+DATASET: R, IMB 1.0, ACC 80.49666666666667
+DATASET: R, IMB: 1.0, Total Macro-F1 after training: 0.7788, Head Acc after training: 0.8529 Tail Acc after Training: 0.7788
+
+DATASET: V, IMB 1.0, ACC 63.95
+DATASET: V, IMB: 1.0, Total Macro-F1 after training: 0.6264, Head Acc after training: 0.5925 Tail Acc after Training: 0.6512
+
+DATASET: S, IMB 1.0, ACC 50.91866611644953
+DATASET: S, IMB: 1.0, Total Macro-F1 after training: 0.4841, Head Acc after training: 0.5180 Tail Acc after Training: 0.5070
+
+
+
+
+
+
+
+
+
+
+
+DATASET: caltech101, IMB 0.1, ACC 94.14634146341463
+DATASET: caltech101, IMB: 0.1, Total Macro-F1 after training: 0.9117, Head Acc after training: 0.9829 Tail Acc after Training: 0.9037
+
+DATASET: pets, IMB 0.1, ACC 87.43927827897294
+DATASET: pets, IMB: 0.1, Total Macro-F1 after training: 0.8539, Head Acc after training: 0.7962 Tail Acc after Training: 0.9269
+
+DATASET: cars, IMB 0.1, ACC 69.28705833159106
+DATASET: cars, IMB: 0.1, Total Macro-F1 after training: 0.6446, Head Acc after training: 0.6993 Tail Acc after Training: 0.6891
+
+DATASET: flowers102, IMB 0.1, ACC 71.32601351351352
+DATASET: flowers102, IMB: 0.1, Total Macro-F1 after training: 0.6452, Head Acc after training: 0.6612 Tail Acc after Training: 0.7462
+
+DATASET: food101, IMB 0.1, ACC 86.10641891891892
+DATASET: food101, IMB: 0.1, Total Macro-F1 after training: 0.8405, Head Acc after training: 0.8478 Tail Acc after Training: 0.8703
+
+DATASET: aircraft, IMB 0.1, ACC 24.68847352024922
+DATASET: aircraft, IMB: 0.1, Total Macro-F1 after training: 0.2029, Head Acc after training: 0.2560 Tail Acc after Training: 0.2403
+
+DATASET: sun397, IMB 0.1, ACC 66.58301413287545
+DATASET: sun397, IMB: 0.1, Total Macro-F1 after training: 0.6278, Head Acc after training: 0.6567 Tail Acc after Training: 0.6723
+
+DATASET: dtd, IMB 0.1, ACC 44.92979719188767
+DATASET: dtd, IMB: 0.1, Total Macro-F1 after training: 0.3764, Head Acc after training: 0.4659 Tail Acc after Training: 0.4377
+
+DATASET: eurosat, IMB 0.1, ACC 58.247142079477406
+DATASET: eurosat, IMB: 0.1, Total Macro-F1 after training: 0.5864, Head Acc after training: 0.4756 Tail Acc after Training: 0.6646
+
+DATASET: ucf101, IMB 0.1, ACC 71.0428798305982
+DATASET: ucf101, IMB: 0.1, Total Macro-F1 after training: 0.6418, Head Acc after training: 0.7484 Tail Acc after Training: 0.6835
+
+DATASET: A, IMB 0.1, ACC 60.585019943861724
+DATASET: A, IMB: 0.1, Total Macro-F1 after training: 0.5501, Head Acc after training: 0.6447 Tail Acc after Training: 0.5731
+
+DATASET: R, IMB 0.1, ACC 81.00416069368204
+DATASET: R, IMB: 0.1, Total Macro-F1 after training: 0.7772, Head Acc after training: 0.8558 Tail Acc after Training: 0.7831
+
+DATASET: V, IMB 0.1, ACC 66.21150493898897
+DATASET: V, IMB: 0.1, Total Macro-F1 after training: 0.5987, Head Acc after training: 0.6845 Tail Acc after Training: 0.6449
+
+DATASET: S, IMB 0.1, ACC 46.9632296220108
+DATASET: S, IMB: 0.1, Total Macro-F1 after training: 0.4542, Head Acc after training: 0.4128 Tail Acc after Training: 0.5100
+
+DATASET: caltech101, IMB 0.05, ACC 93.81611065907242
+DATASET: caltech101, IMB: 0.05, Total Macro-F1 after training: 0.9061, Head Acc after training: 0.9863 Tail Acc after Training: 0.8944
+
+
+
+
+DATASET: pets, IMB 0.05, ACC 87.23404255319149
+DATASET: pets, IMB: 0.05, Total Macro-F1 after training: 0.8439, Head Acc after training: 0.8033 Tail Acc after Training: 0.9329
+
+DATASET: cars, IMB 0.05, ACC 68.90087313816127
+DATASET: cars, IMB: 0.05, Total Macro-F1 after training: 0.6115, Head Acc after training: 0.6883 Tail Acc after Training: 0.6896
+
+DATASET: flowers102, IMB 0.05, ACC 72.08749405611032
+DATASET: flowers102, IMB: 0.05, Total Macro-F1 after training: 0.6296, Head Acc after training: 0.6521 Tail Acc after Training: 0.7740
+
+DATASET: food101, IMB 0.05, ACC 85.6088944305902
+DATASET: food101, IMB: 0.05, Total Macro-F1 after training: 0.8220, Head Acc after training: 0.8387 Tail Acc after Training: 0.8719
+
+DATASET: aircraft, IMB 0.05, ACC 22.972972972972972
+DATASET: aircraft, IMB: 0.05, Total Macro-F1 after training: 0.1759, Head Acc after training: 0.2436 Tail Acc after Training: 0.2163
+
+DATASET: sun397, IMB 0.05, ACC 65.88042588042588
+DATASET: sun397, IMB: 0.05, Total Macro-F1 after training: 0.5906, Head Acc after training: 0.6560 Tail Acc after Training: 0.6614
+
+DATASET: dtd, IMB 0.05, ACC 43.37811900191939
+DATASET: dtd, IMB: 0.05, Total Macro-F1 after training: 0.3446, Head Acc after training: 0.4516 Tail Acc after Training: 0.4176
+
+DATASET: eurosat, IMB 0.05, ACC 54.491996079712514
+DATASET: eurosat, IMB: 0.05, Total Macro-F1 after training: 0.5457, Head Acc after training: 0.4893 Tail Acc after Training: 0.6016
+
+DATASET: ucf101, IMB 0.05, ACC 70.58823529411765
+DATASET: ucf101, IMB: 0.05, Total Macro-F1 after training: 0.6147, Head Acc after training: 0.7378 Tail Acc after Training: 0.6759
+
+DATASET: A, IMB 0.05, ACC 60.55106418082825
+DATASET: A, IMB: 0.05, Total Macro-F1 after training: 0.5328, Head Acc after training: 0.6472 Tail Acc after Training: 0.5669
+
+DATASET: R, IMB 0.05, ACC 81.56499755341706
+DATASET: R, IMB: 0.05, Total Macro-F1 after training: 0.7605, Head Acc after training: 0.8533 Tail Acc after Training: 0.7870
+
+DATASET: V, IMB 0.05, ACC 67.00243139979159
+DATASET: V, IMB: 0.05, Total Macro-F1 after training: 0.6170, Head Acc after training: 0.6805 Tail Acc after Training: 0.6601
+
+DATASET: S, IMB 0.05, ACC 46.3299534468465
+DATASET: S, IMB: 0.05, Total Macro-F1 after training: 0.4425, Head Acc after training: 0.4166 Tail Acc after Training: 0.5071
+
+DATASET: caltech101, IMB 0.01, ACC 94.8822463768116
+DATASET: caltech101, IMB: 0.01, Total Macro-F1 after training: 0.9014, Head Acc after training: 0.9854 Tail Acc after Training: 0.9078
+
+DATASET: pets, IMB 0.01, ACC 85.09316770186335
+DATASET: pets, IMB: 0.01, Total Macro-F1 after training: 0.7840, Head Acc after training: 0.8016 Tail Acc after Training: 0.9272
+
+DATASET: cars, IMB 0.01, ACC 69.63410033949452
+DATASET: cars, IMB: 0.01, Total Macro-F1 after training: 0.5643, Head Acc after training: 0.6898 Tail Acc after Training: 0.7060
+
+DATASET: flowers102, IMB 0.01, ACC 71.97943444730078
+DATASET: flowers102, IMB: 0.01, Total Macro-F1 after training: 0.5918, Head Acc after training: 0.6845 Tail Acc after Training: 0.7703
+
+DATASET: food101, IMB 0.01, ACC 85.29770992366412
+DATASET: food101, IMB: 0.01, Total Macro-F1 after training: 0.7639, Head Acc after training: 0.8421 Tail Acc after Training: 0.8700
+
+DATASET: aircraft, IMB 0.01, ACC 24.475524475524477
+DATASET: aircraft, IMB: 0.01, Total Macro-F1 after training: 0.1800, Head Acc after training: 0.2483 Tail Acc after Training: 0.2390
+
+DATASET: sun397, IMB 0.01, ACC 65.54642166344294
+DATASET: sun397, IMB: 0.01, Total Macro-F1 after training: 0.5367, Head Acc after training: 0.6503 Tail Acc after Training: 0.6639
+
+DATASET: dtd, IMB 0.01, ACC 41.22562674094708
+DATASET: dtd, IMB: 0.01, Total Macro-F1 after training: 0.2909, Head Acc after training: 0.4318 Tail Acc after Training: 0.3813
+
+DATASET: eurosat, IMB 0.01, ACC 48.29596412556054
+DATASET: eurosat, IMB: 0.01, Total Macro-F1 after training: 0.4536, Head Acc after training: 0.4295 Tail Acc after Training: 0.5803
+
+DATASET: ucf101, IMB 0.01, ACC 71.73076923076923
+DATASET: ucf101, IMB: 0.01, Total Macro-F1 after training: 0.5683, Head Acc after training: 0.7438 Tail Acc after Training: 0.6742
+
+DATASET: A, IMB 0.01, ACC 61.46163215590743
+DATASET: A, IMB: 0.01, Total Macro-F1 after training: 0.4742, Head Acc after training: 0.6450 Tail Acc after Training: 0.5652
+
+DATASET: R, IMB 0.01, ACC 82.92516231917075
+DATASET: R, IMB: 0.01, Total Macro-F1 after training: 0.7010, Head Acc after training: 0.8541 Tail Acc after Training: 0.7933
+
+DATASET: V, IMB 0.01, ACC 66.0521582733813
+DATASET: V, IMB: 0.01, Total Macro-F1 after training: 0.5866, Head Acc after training: 0.6815 Tail Acc after Training: 0.6354
+
+DATASET: S, IMB 0.01, ACC 45.26434831778343
+DATASET: S, IMB: 0.01, Total Macro-F1 after training: 0.4171, Head Acc after training: 0.4222 Tail Acc after Training: 0.5024
+
